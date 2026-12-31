@@ -86,7 +86,7 @@ crazygames.remove_auth_listener()
 
 After detecting a login using the Auth Listener, if you use the CrazyGames account as an identifier you should fetch the user's progress from your back-end.
 
-If you rely on the [data module](data) or [automatic progress save](https://docs.crazygames.com/other/aps/), CrazyGames' system automatically reloads the game in case of a login.
+If you rely on the [data module](https://defold.com/extension-crazygames/data/) or [automatic progress save](https://docs.crazygames.com/other/aps/), CrazyGames' system automatically reloads the game in case of a login.
 
 
 ## Get current user
